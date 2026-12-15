@@ -433,10 +433,6 @@ $$𝟙 ≡ 1$$
 
 ---
 
-
-
----
-
 Google Search AI:
 
 ## 1. Simple Syntax (Pure UTF-8)
@@ -444,24 +440,34 @@ Google Search AI:
 GitHub's KaTeX renderer natively supports raw Unicode characters inside `$$` math delimiters without requiring LaTeX macro backslashes:
 
 ```markdown
-$$𝟙 ≡ 1$$
+$$
+𝟙 ≡ 1
+$$
 ```
 
 **Rendered Output:**
-\[𝟙 ≡ 1\]
+
+$$
+𝟙 ≡ 1
+$$
 
 ---
 
 ## 2. Advanced Syntax (Algebraic & Vector Identity)
 
-For formal algebraic, dimensional, or vector space notation, standard KaTeX macros combine the algebraic identity element (\(\mathbb{1}\)), unit vector magnitude (\(\Vert{}\hat{u}\Vert{}\)), and scalar unity (\(1\)):
+For formal algebraic, dimensional, or vector space notation, standard KaTeX macros combine the algebraic identity element ($\mathbb{1}$), unit vector magnitude ($\Vert{}\hat{u}\Vert{}$), and scalar unity ($1$):
 
 ```markdown
-$$\mathbb{1} \equiv \|\hat{u}\| \triangleq 1$$
+$$
+\mathbb{1} \equiv \|\hat{u}\| \triangleq 1
+$$
 ```
 
 **Rendered Output:**
-\[\mathbb{1} \equiv \Vert{}\hat{u}\Vert{} \triangleq 1\]
+
+$$
+\mathbb{1} \equiv \Vert{}\hat{u}\Vert{} \triangleq 1
+$$
 
 ### Symbol Breakdown
 * **`\mathbb{1}` (`𝟙`)**: The algebraic identity element (unit).
