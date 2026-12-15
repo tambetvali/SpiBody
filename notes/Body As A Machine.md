@@ -39,9 +39,23 @@ Body, indeed can show you biological-material reframings, and it can work throug
 
 My body also is growing to this:
 - When I become unbalanced by mental control of my body, or if I do sharp turn on street to avoid running onto other person;
-  - After my body does rebalancing in new situation of gravity-acceleration-position and does not need me to create a millisecond-break, still noticeable now, to get balanced, but I smoothly run to new balance and the situation while I often, try to sense the way without looking, people and objects looking backwards, and this is my common exercise for 3 years which now, involves raising safety in complex street situations where many people run in different directions on one knot. Well it's the Peaceful Jedi.
+  - After my body does rebalancing in new situation of gravity-acceleration-position and does not need me to create a millisecond-break, still noticeable now, to get balanced, but I smoothly run to new balance and the situation while I often, try to sense the way without looking, people and objects looking backwards, and this is my common exercise for 3 years which now, involves raising safety in complex street situations where many people run in different directions on one knot. Well it's the Peaceful Jedi;
+    - Shaman: I feel the surroundings,
+      - Mr. Bean, Charles Chaplin: I know the movement is safe by feeling luck, yet unknown what's going to be happen - vision directly on whether the time goes on not why or how the next moment would be;
+        - Peaceful Jedi Warrior:
+          - Then light appears in my eyes, and I go in smooth, like 20m move, feeling it all in advance;
+            - or I can presee the dynamics - how bodies choose, how they do inertial dynamics;
+              - in both jedi and dynamic case, it's the perfect, oracle felt flow without even looking, with Jedi light - Jedi in Star Wars does it for hours in spaceship-boat, where the critical long flow in team game is the Death Star Attack.
+                - the peaceful way is to systematize your life activities;
+                  - and also my hands get strong:
+                    - hands, the palms of hands, are most resistant to long-term training;
+                    - effortless long training producing effortless battery-life-cycle and overall health, mixed with internal-organ training in short sessions with long time distance, which is also effortless; exercise on bones, muscles and nerves - hand nerves, in many combined exercise, also get blacked out and function is what you need, so blacking them out means to train them in resistance and function; what it means - your fingers do not feel anything but blackout, when you touch things; in Estonian "death of the leg" which is most typical if you sit down in soldier position for some time, and training of blood circulation and especially nerves helps to keep them "alive", in Estonian (in English it goes to sleep and awake, but "alive" is accepted if properly pronounced, as common Nordic dialect perhaps essentially in their dialect way of saying the specific word, which does not collide with English Oxford / International / Classic).
 
+The part which connects palms to rest of hand, when palm as whole is moved or the thumb or it's hidden part which is most important of hidden parts:
+- They are simplest to run into long-time work experience, as work is mythos of hands, and journey is the one of legs, or trade and bringing the fruits, leaving the trash for legs.
+  - Heart, here, is multi-person unity and whole head has organs which sense and act on long distance, mostly through various wave physics and their hologram and stereo qualities of both and all; where even sensations of heat and energy are ones of mostly internal or external vibration (because heat, when it's not vibration, is $H_ext$ time and space analog in thus, exponent-linearized space projection and time recursion projection, and any applicable custom atomatea).
 
+So this is where it becomes daoist illumination, where Viking "Illumination" would be "***enter to material here and now, your body glowth***" - **The *Material Magic***.
 
 ---
 
