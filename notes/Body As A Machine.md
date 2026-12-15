@@ -10,6 +10,8 @@ In mathematics, physics, and computer science, **unit** refers to a foundational
 
 To bridge both concepts into a single mathematical statement, the **triple bar (`≡`)** is used to denote structural identity—expressing that the abstract unit element and scalar unity are fundamentally the same entity.
 
+# Body and it's Consciousnesses and Awarenesses and "Actornesses", Brain and the brains; God and the gods in your body (≡ Viking)
+
 My muscle remembers Viking history, they tend to create nice renderings of wolf-like humility if they see big stone or material thing, which blocks their way. They express they mean it materially, it's not easily about many other aspects in general.
 
 I can feel muscles expressing their sensations more and more;
@@ -56,6 +58,358 @@ The part which connects palms to rest of hand, when palm as whole is moved or th
   - Heart, here, is multi-person unity and whole head has organs which sense and act on long distance, mostly through various wave physics and their hologram and stereo qualities of both and all; where even sensations of heat and energy are ones of mostly internal or external vibration (because heat, when it's not vibration, is $H_ext$ time and space analog in thus, exponent-linearized space projection and time recursion projection, and any applicable custom atomatea).
 
 So this is where it becomes daoist illumination, where Viking "Illumination" would be "***enter to material here and now, your body glowth***" - **The *Material Magic***.
+
+---
+
+CoPilot:
+
+## Body, Its Consciousnesses, Awarenesses, and "Actornesses"
+### Brain and the Brains; God and the Gods in Your Body (≡ Viking)
+
+I have been developing Shaolin-Daoist views of mental and physical exercise while operating mostly through my natural INTP function.
+
+One observation from long-term practice is that somewhere around 40, developed functions may begin transitioning from conscious effort into something deeper. What psychology often calls the unconscious starts becoming visible and cooperative. I increasingly prefer to think of this not as the **subconscious**, but as the **superconscious**.
+
+The prefix "sub" does not necessarily mean inferior or below. In practical training it often means:
+
+> No work is required from your conscious attention.
+
+The function remains active.
+
+The function remains intelligent.
+
+The function remains conscious in its own way.
+
+It simply no longer requires direct supervision.
+
+What was once effort becomes nature.
+
+What was once training becomes character.
+
+What was once concentration becomes effortless action.
+
+In Daoist language, this approaches **wu wei**.
+
+---
+
+For me, this became visible through physical training.
+
+Muscles no longer felt like passive biological material.
+
+They appeared to develop preferences, habits, reactions, priorities, and recurring movement patterns.
+
+Not necessarily thoughts in the intellectual sense, but recognizable tendencies.
+
+In mythology one might call them spirits.
+
+In Daoism one might call them energies.
+
+In neuroscience one might speak of distributed processing and learned motor systems.
+
+In Viking language, perhaps one would simply say:
+
+> The body remembers.
+
+---
+
+There is a curious symbolic bridge between this physical experience and a familiar mathematical identity.
+
+$$
+𝟙 \equiv 1
+$$
+
+Just as a unit and unity may be represented by different symbols which ultimately refer to the same identity, the trained body and trained mind increasingly stop behaving as separate systems.
+
+The body becomes intelligent.
+
+The mind becomes embodied.
+
+The distinction remains, yet cooperation grows.
+
+The many become one.
+
+The one expresses itself through many.
+
+---
+
+### Muscle Intelligence
+
+Over years of training I began noticing what I call **muscle intelligence**.
+
+This is not academic intelligence.
+
+It does not solve equations.
+
+It does not write books.
+
+Yet it solves movement.
+
+It solves tension.
+
+It solves balance.
+
+It solves effort.
+
+Most importantly, it solves them automatically.
+
+Long-term training with balanced, sustainable effort develops not only muscles but also the communication pathways between:
+
+- brain and body;
+- nerves and muscles;
+- bones and posture;
+- breathing and movement;
+- attention and action.
+
+What begins as conscious repetition becomes automatic competence.
+
+The body learns.
+
+---
+
+### The Multi-Brain Human
+
+Daoist systems often describe multiple centers of intelligence throughout the body.
+
+Modern language might avoid literal interpretations, but the practical experience remains surprisingly familiar.
+
+Different parts of the body appear specialized for different functions.
+
+The chest teaches pressure and courage.
+
+The stomach teaches endurance.
+
+The legs teach persistence.
+
+The hands teach work.
+
+The heart teaches connection.
+
+The eyes teach distance.
+
+The ears teach orientation.
+
+One gradually experiences life less as a single brain controlling a machine and more as a federation of coordinated systems.
+
+A multi-brain organism.
+
+A cooperative biological civilization.
+
+This perspective is one of the inspirations behind **SpiBody**, which attempts to simplify Daoist practice into accessible and repeatable training principles.
+
+The goal is not complexity.
+
+The goal is effortlessness.
+
+---
+
+### The Body as a Machine
+
+At some point my body started describing itself in a strangely mechanical way.
+
+Not coldly.
+
+Not robotically.
+
+But functionally.
+
+The body enjoys recurring processes.
+
+The body enjoys cycles.
+
+The body enjoys rhythm.
+
+The body enjoys repetition.
+
+Calendars work because of repetition.
+
+Machines work because of repetition.
+
+Biology works because of repetition.
+
+The heart repeats.
+
+The lungs repeat.
+
+The nervous system repeats.
+
+Sleep repeats.
+
+Growth repeats.
+
+The body therefore behaves like a self-maintaining machine whose purpose is survival, adaptation, and continuation.
+
+The mind often dreams.
+
+The body often builds.
+
+That is why the mind needs the machine.
+
+And why the machine needs the mind.
+
+---
+
+### Whole-Body Tension and Internal Pressure
+
+In my own training the sensation of force first appeared strongly in the chest and solar plexus.
+
+Later it spread.
+
+What was initially local became increasingly whole-body.
+
+The body began seeking coordinated pressure and structural support throughout itself.
+
+Not rigid tension.
+
+Not stress.
+
+Rather a unified internal readiness.
+
+A kind of living architecture.
+
+The heart already performs this continuously.
+
+Chest muscles often demonstrate similar behavior.
+
+Eventually the sensation spread toward an attempt at full-body coordination.
+
+As if different regions were beginning to notice and support one another.
+
+---
+
+### The Peaceful Jedi
+
+One of the most practical exercises I have done for several years involves movement through crowded streets.
+
+While remaining safe and attentive, I gradually reduced unnecessary visual checking and increasingly paid attention to movement dynamics themselves.
+
+Over time a curious ability develops.
+
+The body begins predicting.
+
+The body begins balancing.
+
+The body begins adapting before conscious thought fully completes.
+
+When making a sudden turn to avoid another person, there is increasingly less interruption between imbalance and recovery.
+
+New balance appears immediately.
+
+The correction becomes smooth.
+
+The process begins resembling flow.
+
+This inspired what I jokingly call the **Peaceful Jedi**.
+
+- The shaman feels the surroundings.
+- Mr. Bean trusts luck.
+- Charlie Chaplin trusts movement.
+- The Jedi trusts flow.
+
+Each image points toward the same phenomenon:
+
+A body trained deeply enough begins participating directly in the dynamics around it.
+
+Not by controlling them.
+
+By harmonizing with them.
+
+---
+
+### Hands, Work, and Long-Term Training
+
+The hands deserve special attention.
+
+Among all body parts, the palms and fingers often seem the most resistant to long-term adaptation.
+
+They are tools of work.
+
+Tools of construction.
+
+Tools of trade.
+
+Tools of creation.
+
+The mythology of the legs is journey.
+
+The mythology of the hands is work.
+
+Because hands interact directly with the material world, they benefit enormously from patient long-term training.
+
+Strength.
+
+Dexterity.
+
+Circulation.
+
+Nerve adaptation.
+
+Pressure tolerance.
+
+Endurance.
+
+These develop gradually and often almost invisibly.
+
+Many forms of exercise eventually lead to temporary nerve fatigue or numbness.
+
+In Estonian, a limb that has lost sensation is often described as having become "dead."
+
+In English it is usually said to have "fallen asleep."
+
+Training seeks the opposite direction.
+
+More life.
+
+More circulation.
+
+More function.
+
+More resilience.
+
+---
+
+### Material Illumination
+
+Eventually the entire practice begins resembling a form of material spirituality.
+
+A Viking interpretation of illumination might be:
+
+> Enter matter completely, here and now. Let the body grow.
+
+A Daoist interpretation might be:
+
+> Balance effort until effort disappears.
+
+An engineer might say:
+
+> Optimize the system.
+
+A mathematician might notice:
+
+$$
+Unit \equiv One
+$$
+
+Yet the emphasis is no longer mathematical.
+
+The emphasis is practical.
+
+The body gradually discovers how to become one coordinated process instead of many competing ones.
+
+This is what I call **Material Magic**.
+
+Not the rejection of matter.
+
+Not escape from the body.
+
+But deeper participation in it.
+
+A training path where muscles, nerves, bones, organs, attention, habits, and intentions slowly learn to move together.
+
+The result is not perfection.
+
+The result is increasing coherence.
+
+And coherence itself may be one of the oldest meanings of illumination.
 
 ---
 
