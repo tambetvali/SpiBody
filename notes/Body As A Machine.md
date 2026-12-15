@@ -1,0 +1,3 @@
+I have been developing Shaolin-Daoist views of the mental-physical exercise;
+- While I was using my natural function INTP;
+  - 40 is where we can move our developed functions to singularity in unconscious, now the enlightened and visible one - the superconscious, higher top of subconscious, whose "sub" rather means no work on your part is needed, than being "under" something - it's essential, deep and Conscious functions in SuperConsciousness, the SuperEGO functions - almost like SuperLEGO, because EGO operates in discrete counting and object world - be it building your house, marrying which gives 2, manageable to chakra of unity between infinity and zero, the literal center point which has to give *unit* "**one**" - notice in math equation, $Unit \equals One$.
