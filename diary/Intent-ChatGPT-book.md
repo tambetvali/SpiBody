@@ -1,3 +1,7 @@
+![AI Book](AIBook.png)
+
+<br>
+
 This is centered at Intent.md, also about Growth, SpiBodyEveryday, other documents in repo, in less and less.
 - ***Notice it's a long book to read. By ChatGPT.***
 
