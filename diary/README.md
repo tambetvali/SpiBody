@@ -1,3 +1,7 @@
+https://www.youtube.com/watch?v=DD6YqFxC77o
+
+https://www.youtube.com/watch?v=fiXlbr5dkKE
+
 # Diary Notes
 
 Here, perhaps sometimes I have some to say about how it's developing, and how I'm going on.
